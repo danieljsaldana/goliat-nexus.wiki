@@ -28,4 +28,4 @@ Prod Container Apps is zonal; Cosmos remains single-region. This is not complete
 
 ## Validation evidence
 
-Local mocked-provider tests and a real reference installation cover WAF, private APIs, Cosmos, events, secrets and the agent. See `docs/VALIDACION.md` in the source for evidence and limitations. Pending restoration, load and isolation exercises are not described as completed. Automated scanning cannot guarantee the absence of every secret or vulnerability.
+Local mocked-provider tests verify code contracts and controls. Complete the production criteria in `docs/OPERACION_Y_RECUPERACION.md` and review the limits in `docs/SEGURIDAD.md`. Keep installation evidence in a private destination; restoration, load and isolation tests must run in your environment. Automated scanning cannot guarantee the absence of every secret or vulnerability.

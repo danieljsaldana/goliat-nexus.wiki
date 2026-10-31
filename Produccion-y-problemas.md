@@ -28,4 +28,4 @@ Container Apps Prod es zonal; Cosmos sigue en una región. Esto no constituye al
 
 ## Qué se ha validado
 
-Hay pruebas locales con proveedores simulados y una instalación de referencia con WAF, APIs privadas, Cosmos, eventos, secretos y agente. La evidencia y sus límites están en `docs/VALIDACION.md` del código. No presenta como realizadas las pruebas de restauración, carga o aislamiento pendientes. Ningún escaneo automático garantiza ausencia total de secretos o vulnerabilidades.
+Las pruebas locales con proveedores simulados verifican contratos y controles del código. Completa los criterios de producción de `docs/OPERACION_Y_RECUPERACION.md` y consulta los límites en `docs/SEGURIDAD.md`. Conserva la evidencia de tu instalación en un destino privado; las pruebas de restauración, carga y aislamiento deben ejecutarse en tu entorno. Ningún escaneo automático garantiza ausencia total de secretos o vulnerabilidades.
